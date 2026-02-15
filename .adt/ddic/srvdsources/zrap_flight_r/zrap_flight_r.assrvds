@@ -1,0 +1,8 @@
+@EndUserText.label: 'Flight Refrence - Read Only'
+@ObjectModel.leadingEntity.name: '/DMO/C_Connection_R'
+define service ZRAP_FLIGHT_R {
+  expose ZRAP_C_Connection_R;
+  expose ZRAP_C_Flight_R;
+  expose ZRAP_I_carrier      as Airline;
+  expose ZRAP_I_Airport      as Airport;
+}
